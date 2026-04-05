@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <!-- Meta data provided in the head section -->
+
+</head>
+
+<body>
+
+  <header>
+    <!-- Header content -->
+
+
+    <nav>
+      <a href="#about">About</a> |
+      <!-- Example link to demonstarte link to be opened in the same tab without giving target="_blank" -->
+      <a href="#projects">Projects</a> |
+      <!-- Link that opens project section present in same page not using target="_blank" -->
+      <a href="#contact">Contact</a> |
+      <!-- Link that opens contact section present in same page not using target="_blank" -->
+
+
+      <a href="https://in.linkedin.com/" target="_blank">LinkedIn</a>
+      <!-- Dummy link that redirects to linkedin home page with giving target="_blank -->
+
+    </nav>
+
+
+  </header>
+
+  <main>
+    <h1> Aiswarya Anand</h1>
+    <p>Web Developer | Logical Thinker</p>
+
+    <figure>
+      <!-- figure tag for the profile image -->
+      <img src="./images/image.png" alt="Profile picture of Aiswarya Anand" width="400" height="400">
+      <figcaption>Aiswarya Anand</figcaption>
+    </figure>
+
+
+    <section id="about">
+
+      <article>
+        <!-- About Me Section -->
+        <h2>About Me Section:</h2>
+
+        <p>Hello! I'm <span style="font-weight: bold; font-style: italic;">Aiswarya Anand</span>, a passionate web
+          developer who loves creating clean and user-friendly
+          websites. <br>
+          I enjoy learning new technologies and turning creative ideas into reality through code.</p>
+
+      </article>
+    </section>
+
+    <section>
+      <article>
+
+        <!-- Skills Section -->
+
+        <h2>Skills</h2>
+
+        <ul>
+          <li> HTML</li>
+          <li>CSS</li>
+          <li>Python</li>
+          <li>Automation Testing</li>
+          <li>Manual Testing</li>
+        </ul>
+
+
+
+        <!-- Projects Section -->
+
+        <h2>Project Domains</h2>
+
+        <ol>
+          <li>Test Management Tool</li>
+          <li>Health Care Management</li>
+          <li>Cloud based applications</li>
+        </ol>
+
+
+      </article>
+    </section>
+
+    <!--PROJECTS SECTION-->
+    <section id="projects">
+      <h2 style="color:#ff0026">My Projects</h2>
+
+      <article>
+        <h3>Portfolio Website</h3>
+        <p>A simple and elegant personal portfolio built using pure HTML5. It showcases my skills, projects, and contact
+          form with validation.</p>
+        <p><a href="https://github.com/Aiswarya-anand/Assignment1/blob/main/index.html" target="_blank">View Live</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Automation Testing Framework</h3>
+        <p>A Selenium-based automation testing framework that improves testing efficiency and reduces manual effort.</p>
+        <!-- Dummy link to Github-->
+        <p><a href="https://github.com/" target="_blank">View on GitHub</a></p>
+      </article>
+    </section>
+
+    <!--CONTACT SECTION-->
+    <section id="contact">
+      <h2 style="color:rgb(116, 188, 113); text-decoration: underline;">Contact Me : </h2>
+      <p>If you'd like to get in touch, feel free to fill out the form below:</p>
+
+      <!-- Contact Form with Validation -->
+      <form action="#" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" pattern="^[a-zA-Z\s]+$" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="subject">Subject:</label><br>
+        <input type="text" id="subject" name="subject" maxlength="30" placeholder="Subject" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30" placeholder="Type your message..."
+          required></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <!-- Footer content -->
+    <p>Contact me at: <a href="mailto:aiswarya@example.com">aiswarya@example.com </a></p>
+
+
+    <p>© 2025 Aiswarya Anand. All rights reserved.</p>
+
+  </footer>
+
+</body>
+
+</html>
