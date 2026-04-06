@@ -115,25 +115,35 @@
 
       <!-- Contact Form with Validation -->
       <form action="#">
-        <label for="name">Name:</label><br>
-        <!-- Text input for name -->
-        <input type="text" id="name" name="name" placeholder="Enter your name" pattern="^[a-zA-Z\s]+$" required><br><br>
 
-        <label for="email">Email:</label><br>
-        <!-- email input with type="email" -->
-        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+        <fieldset>
+          <legend
+            style="font-size: 18px; font-weight: bold; color: white; background-color: #048c0b; padding: 5px 15px;">
+            Contact Details</legend>
 
-        <label for="subject">Subject:</label><br>
-        <!-- subject input text with maxlength-->
-        <input type="text" id="subject" name="subject" maxlength="30" placeholder="Subject" required><br><br>
 
-        <label for="message">Message:</label><br>
-        <!-- text box with placeholder -->
-        <textarea id="message" name="message" rows="5" cols="30" placeholder="Type your message..."
-          required></textarea><br><br>
+          <label for="name">Name:</label><br>
+          <!-- Text input for name -->
+          <input type="text" id="name" name="name" placeholder="Enter your name" pattern="^[a-zA-Z\s]+$"
+            required><br><br>
 
-        <button type="submit">Send Message</button>
-        <!-- To submit the data collected through the form -->
+          <label for="email">Email:</label><br>
+          <!-- email input with type="email" -->
+          <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+          <label for="subject">Subject:</label><br>
+          <!-- subject input text with maxlength-->
+          <input type="text" id="subject" name="subject" maxlength="30" placeholder="Subject" required><br><br>
+
+          <label for="message">Message:</label><br>
+          <!-- text box with placeholder -->
+          <textarea id="message" name="message" rows="5" cols="30" placeholder="Type your message..."
+            required></textarea><br><br>
+
+          <button type="submit">Send Message</button>
+          <!-- To submit the data collected through the form -->
+        </fieldset>
+
       </form>
     </section>
 
